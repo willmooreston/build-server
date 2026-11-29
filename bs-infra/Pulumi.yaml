@@ -1,0 +1,17 @@
+name: bs-infra
+description: A minimal TypeScript Pulumi program
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: typescript
+  # gcp:project:
+  #   description: The Google Cloud project to deploy into
+  # gcp:zone:
+  #   description: The Google Cloud zone
+  # gcp:credentials:
+  #   description: Your GCP Service Account key contents for GKE Administration
+  #   secret: true

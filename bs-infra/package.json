@@ -1,0 +1,13 @@
+{
+    "name": "bs-infra",
+    "main": "index.ts",
+    "devDependencies": {
+        "@types/node": "^18",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "@pulumi/gcp": "^10.5.0",
+        "@pulumi/kubernetes": "^4.8.1",
+        "@pulumi/pulumi": "^3.113.0"
+    }
+}
