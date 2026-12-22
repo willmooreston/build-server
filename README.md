@@ -1,4 +1,4 @@
-goal: use `Pulumi` to deploy `Buildkite` to `GKE`, with `Honeycomb` for metrics.
+goal: use `Pulumi` to deploy `Buildkite` to `GKE`, with `Honeycomb` for metrics, all by hand without AI.
 
 built with a mix of:
 * https://www.pulumi.com/dev/examples/gcp-ts-gke-hello-world/
