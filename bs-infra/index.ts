@@ -17,6 +17,7 @@ const cluster = new gcp.container.Cluster(name, {
     datapathProvider: "ADVANCED_DATAPATH",
 
     minMasterVersion: masterVersion,
+    deletionProtection: false
 });
 
 const nodePool = new gcp.container.NodePool("primary-node-pool", {
